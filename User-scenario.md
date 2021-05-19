@@ -1,4 +1,4 @@
-# user scenario
+# User scenario
 Sarah doet haar dagelijkse rondje door het tehuis heen en komt langs de kamer van Arie. Arie is 85 jaar oud en heeft erg veel last van Alzheimers. Hij herkent zijn eigen familie niet meer en kan zich niets meer van zijn jeugd herinneren. Sarah vindt dit erg jammer omdat ze hierdoor nooit een gesprek heeft met Arie, terwijl hij veel leuke foto’s van zijn kinderen op vakantie heeft staan in zijn kamer.
 
 Om sociaal contact te leggen gebruikt Sarah de Glory Days ipad app. Hiermee kan ze het profiel bekijken van Arie om vervolgens zijn favoriete muziek af te spelen. De familie van Arie heeft ook al wat herinneringen tekstueel en visueel toegevoegd aan bepaalde nummers. Hierdoor kan Sarah een gesprek aanknopen met Arie over bepaalde onderwerpen terwijl ze het nummer afspeelt.
