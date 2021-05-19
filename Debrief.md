@@ -15,5 +15,8 @@ Wij, Rick en Max gaan voor Good Good Not Bad werken aan een Ipad variant van de 
 ## Wie zijn de eindgebruikers?
 De uiteindelijke gebruiker van dit product zijn de mensen met alzheimer, en dit gaat via een verzorger. De applicatie wordt door een verzorger gebruikt waarmee de patiënt herinneringen kan terug beleven. Deze zogenaamde PRO-user is de gebruiker, dit zijn de verzorgers van verzorgingstehuizen en hebben meerdere patiënten waarvoor ze de applicatie kunnen gebruiken.
 
+## Doel van de applicatie
+De PRO-user heeft een dashboard waarbij ze alle patiënten ziet van een tehuis. Hierdoor kan ze een patiënt kiezen om vervolgens bij die patiënt zijn favoriete muziek te zien incl. herinneringen en teksten etc. Deze herinneringen zijn allemaal toegevoegd door familieleden en kennissen. De gebruiker hoeft alleen muziek in te zien om hem eventueel rustig te maken of herinneringen te lezen om vervolgens een gesprek aan te gaan met een betreffende patiënt. De gebruiker kan zelf eventueel ook nummers of herinneringen toevoegen over onderwerpen waar ze achter komt tijdens een gesprek, alleen dit is niet de hoofdzaak. De hoofdzaak voor de PRO-user is om contact te kunnen leggen of de patiënt rustig te maken, het zelf toevoegen van nummers en/of herinneringen als PRO-user is slechts een bijzaak.
+
 ## Oplevering
 Een web application waar een PRO-user gebruik van kan maken,de applicatie moet werken op tablet. Vormgeving moet aansluiten bij eerder gemaakte prototypes/producten, iconen en kleuren kunnen hiervan worden hergebruikt. Product moet online staan en te gebruiken zijn voor iedereen.
