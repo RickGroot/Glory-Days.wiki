@@ -44,7 +44,108 @@ Wij hebben gewerkt in visual studio code en gewerkt met een zo'n duidelijk mogel
 
 
 ## structuur
+```
+glory-days                              
+├─ assets                               
+│  ├─ logo.jpg                          
+│  └─ persona.jpg                       
+├─ public                               
+│  ├─ css                               
+│  │  ├─ chart.css                      
+│  │  ├─ dashboard.css                  
+│  │  ├─ global.css                     
+│  │  ├─ location.css                   
+│  │  ├─ main.css                       
+│  │  ├─ memories.css                   
+│  │  ├─ nav.css                        
+│  │  ├─ newNoteElement.css             
+│  │  ├─ noteElement.css                
+│  │  ├─ noteList.css                   
+│  │  ├─ sort.css                       
+│  │  ├─ userelement.css                
+│  │  ├─ userList.css                   
+│  │  └─ userSessions.css               
+│  ├─ img                               
+│  │  ├─ emotions                       
+│  │  │  ├─ blij.png                    
+│  │  │  ├─ boos.png                    
+│  │  │  ├─ extatisch.png               
+│  │  │  ├─ geagiteerd.png              
+│  │  │  ├─ gedeprimeerd.png            
+│  │  │  ├─ gefrustreerd.png            
+│  │  │  ├─ gelukkig.png                
+│  │  │  ├─ kalm.png                    
+│  │  │  ├─ moe.png                     
+│  │  │  ├─ ontspannen.png              
+│  │  │  ├─ tevreden.png                
+│  │  │  └─ verveeld.png                
+│  │  ├─ fav                            
+│  │  │  ├─ android-chrome-192x192.png  
+│  │  │  ├─ apple-touch-icon.png        
+│  │  │  ├─ favicon-16x16.png           
+│  │  │  ├─ favicon-32x32.png           
+│  │  │  ├─ favicon.ico                 
+│  │  │  ├─ mstile-150x150.png          
+│  │  │  ├─ safari-pinned-tab.svg       
+│  │  │  └─ splash-screen-768x768.png   
+│  │  ├─ bg.png                         
+│  │  ├─ logo.png                       
+│  │  ├─ profile.jpg                    
+│  │  └─ tieneke.png                    
+│  ├─ js                                
+│  │  ├─ graphs.js                      
+│  │  ├─ index-min.js                   
+│  │  ├─ index.js                       
+│  │  └─ userList.js                    
+│  ├─ browserconfig.xml                 
+│  ├─ manifest.json                     
+│  └─ sw.js                             
+├─ server                               
+│  ├─ config.js                         
+│  ├─ database.rules.json               
+│  ├─ getData.js                        
+│  └─ render.js                         
+├─ views                                
+│  ├─ elements                          
+│  │  ├─ article.hbs                    
+│  │  ├─ effect.hbs                     
+│  │  ├─ percentage-big.hbs             
+│  │  └─ percentage-small.hbs           
+│  ├─ layouts                           
+│  │  └─ main.hbs                       
+│  ├─ partials                          
+│  │  ├─ listBlocks                     
+│  │  │  ├─ newNoteElement.hbs          
+│  │  │  ├─ noteElement.hbs             
+│  │  │  ├─ userElement.hbs             
+│  │  │  └─ userSessionsElement.hbs     
+│  │  ├─ lists                          
+│  │  │  ├─ noteListElement.hbs         
+│  │  │  ├─ noteSortElement.hbs         
+│  │  │  ├─ patientList.hbs             
+│  │  │  └─ patientSortElement.hbs      
+│  │  ├─ charts.hbs                     
+│  │  ├─ footer.hbs                     
+│  │  ├─ head.hbs                       
+│  │  └─ nav.hbs                        
+│  ├─ chart.hbs                         
+│  ├─ dashboard.hbs                     
+│  ├─ home.hbs                          
+│  ├─ location.hbs                      
+│  ├─ memories.hbs                      
+│  ├─ not-found.hbs                     
+│  ├─ noteList.hbs                      
+│  ├─ offline.hbs                       
+│  └─ userList.hbs                      
+├─ app.js                               
+├─ database-example.json                
+├─ firebase.json                        
+├─ LICENSE                              
+├─ package-lock.json                    
+├─ package.json                         
+└─ readme.md                            
 
+```
 > *app.js*  
 
 Start van de applicatie, staat in de root van het project.
