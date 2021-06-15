@@ -1,6 +1,6 @@
-# Debriefing
 Wij, Rick Groot en Max Mulder hebben voor GoodGoodNotBad tijdens het vak meesterproef van de minor web development gewerkt aan een iPad Dashboard voor Glory Days. Hiervoor hebben wij eerst een debriefing opgesteld en vervolgens gekeken naar het probleem. Vanuit dit oogpunt hebben wij een oplossing gemaakt.
 
+# Debriefing
 ## Wat is Glory Days?
 Glory Days is een applicatie van het bedrijf Good Good Not Bad. Glory Days zorgt ervoor dat alzheimer patiënten meer sociaal contact krijgen met hun familie, vrienden of verzorgers. Dit wordt gedaan doordat er in Glory Days een profiel maakt van een alzheimer patiënt. Hierbij wordt muziek toegevoegd aan het profiel door de familie of vrienden waaraan de patiënt positieve herinneringen heeft. Hierdoor zal de patiënt weer wat herinneringen terugkrijgen aan de periode van zijn en of haar muziek.
 
