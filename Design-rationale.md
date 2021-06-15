@@ -33,10 +33,12 @@ Voor de app hebben wij ervoor gekozen om de index pagina echt een dashboard te m
 
 ## Landscape mode
 <img align='right' src="https://github.com/RickGroot/Glory-Days/blob/main/assets/landscape.png?raw=true" width="300" style="background: white">  
+
 Voor landscape mode hebben wij de pagina vooral opgedeeld in 2 colommen. Zo zie je op het dasboard links de grafieken (scrollbaar) en rechts statische elementen. Op de patientenlijst is dit ook het geval. links is een scrollbare patienten lijst en rechts een statische sorteer sectie of patient informatie. Dit is precies hetzelfde zo gedaan bij de notities. Druk je op herinneringen dan hebben wij ons weer aan de 2 colommen gehouden. Dit scherm is volledig geupscaled van de iPhone variant. Hierom hebben wij links de patientinformatie en rechts positieve en negatieve herinneringen geplaatst van de patient die scrollbaar zijn. [Zie meer landscape schermen](https://www.notion.so/Portrait-Mode-75f2586e7f5f4d8d9cc1e3b807c566fb).
 
 ## Portrait mode
 <img align='right' src="https://github.com/RickGroot/Glory-Days/blob/main/assets/portrait.png?raw=true" width="300" style="background: white">  
+
 Bij portrait hebben we alles nogsteeds opgedeeld in 2 blokken. Alleen de content in deze blokken is wat verschoven zodat alles evengoed toegankelijk is voor de gebruiker. Zo staan nu verschillende knoppen, zoals de sorteer knoppen, onder elkaar in plaats van naast elkaar. Op deze manier blijft alles overzichtelijk en bruikbaar, terwijl het nogsteeds dezelfde style en hoofd-layout heeft van de landscape versie. Het dashboard heeft wel een iets andere indeling gekregen, met boven horizontal scrolling met de grotere grafieken en daaronder de kleine grafieken in een grid-layout. [Zie meer portrait schermen](https://www.notion.so/Portrait-Mode-75f2586e7f5f4d8d9cc1e3b807c566fb).
 
 ***
