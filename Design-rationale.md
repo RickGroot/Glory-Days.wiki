@@ -32,24 +32,20 @@ Voor de app hebben wij ervoor gekozen om de index pagina echt een dashboard te m
 
 ## Landscape mode
 <img align='right' src="https://github.com/RickGroot/Glory-Days/blob/main/assets/logo.jpg?raw=true" width="300" style="background: white">
-Voor landscape mode hebben wij de pagina vooral opgedeeld in 2 colommen. Zo zie je op het dasboard links de grafieken (scrollbaar) en rechts statische elementen. Op de patientenlijst is dit ook het geval. links is een scrollbare patienten lijst en rechts een statische sorteer sectie of patient informatie. Dit is precies hetzelfde zo gedaan bij de notities. Druk je op herinneringen dan hebben wij ons weer aan de 2 colommen gehouden. Dit scherm is volledig geupscaled van de iPhone variant. Hierom hebben wij links de patientinformatie en rechts positieve en negatieve herinneringen geplaatst van de patient die scrollbaar zijn.
+Voor landscape mode hebben wij de pagina vooral opgedeeld in 2 colommen. Zo zie je op het dasboard links de grafieken (scrollbaar) en rechts statische elementen. Op de patientenlijst is dit ook het geval. links is een scrollbare patienten lijst en rechts een statische sorteer sectie of patient informatie. Dit is precies hetzelfde zo gedaan bij de notities. Druk je op herinneringen dan hebben wij ons weer aan de 2 colommen gehouden. Dit scherm is volledig geupscaled van de iPhone variant. Hierom hebben wij links de patientinformatie en rechts positieve en negatieve herinneringen geplaatst van de patient die scrollbaar zijn. [Zie meer landscape schermen](https://www.notion.so/Portrait-Mode-75f2586e7f5f4d8d9cc1e3b807c566fb).
 
 ## Portrait mode
 <img align='right' src="https://github.com/RickGroot/Glory-Days/blob/main/assets/logo.jpg?raw=true" width="300" style="background: white">
-Bij portrait hebben we alles nogsteeds opgedeeld in 2 blokken. Alleen de content in deze blokken is wat verschoven zodat alles evengoed toegankelijk is voor de gebruiker. Zo staan nu verschillende knoppen, zoals de sorteer knoppen, onder elkaar in plaats van naast elkaar. Op deze manier blijft alles overzichtelijk en bruikbaar, terwijl het nogsteeds dezelfde style en hoofd-layout heeft van de landscape versie. Het dashboard heeft wel een iets andere indeling gekregen, met boven horizontal scrolling met de grotere grafieken en daaronder de kleine grafieken in een grid-layout.
+Bij portrait hebben we alles nogsteeds opgedeeld in 2 blokken. Alleen de content in deze blokken is wat verschoven zodat alles evengoed toegankelijk is voor de gebruiker. Zo staan nu verschillende knoppen, zoals de sorteer knoppen, onder elkaar in plaats van naast elkaar. Op deze manier blijft alles overzichtelijk en bruikbaar, terwijl het nogsteeds dezelfde style en hoofd-layout heeft van de landscape versie. Het dashboard heeft wel een iets andere indeling gekregen, met boven horizontal scrolling met de grotere grafieken en daaronder de kleine grafieken in een grid-layout. [Zie meer portrait schermen](https://www.notion.so/Portrait-Mode-75f2586e7f5f4d8d9cc1e3b807c566fb).
 
 ***
 
 # De code
 Wij hebben gewerkt in visual studio code en gewerkt met een zo'n duidelijk mogelijke mappen structuur. Verders hebben wij door gebruik de maken van handlebars zo min mogelijk code hergebruikt. We hebben vooral in elements gewerkt waarbij wij een specifieke element maken + CSS bestand en dit importeren in de nodige pagina's. Zie hieronder de code structuur.
 
-
 ## structuur
 ```
 glory-days                              
-├─ assets                               
-│  ├─ logo.jpg                          
-│  └─ persona.jpg                       
 ├─ public                               
 │  ├─ css                               
 │  │  ├─ chart.css                      
@@ -62,7 +58,9 @@ glory-days
 │  │  ├─ newNoteElement.css             
 │  │  ├─ noteElement.css                
 │  │  ├─ noteList.css                   
+│  │  ├─ settings.css                   
 │  │  ├─ sort.css                       
+│  │  ├─ styleguide.css                 
 │  │  ├─ userelement.css                
 │  │  ├─ userList.css                   
 │  │  └─ userSessions.css               
@@ -82,21 +80,23 @@ glory-days
 │  │  │  └─ verveeld.png                
 │  │  ├─ fav                            
 │  │  │  ├─ android-chrome-192x192.png  
+│  │  │  ├─ android-chrome-512x512.png  
 │  │  │  ├─ apple-touch-icon.png        
 │  │  │  ├─ favicon-16x16.png           
 │  │  │  ├─ favicon-32x32.png           
 │  │  │  ├─ favicon.ico                 
 │  │  │  ├─ mstile-150x150.png          
-│  │  │  ├─ safari-pinned-tab.svg       
-│  │  │  └─ splash-screen-768x768.png   
+│  │  │  └─ safari-pinned-tab.svg       
 │  │  ├─ bg.png                         
+│  │  ├─ ipadmockupwhite.png            
+│  │  ├─ ipadmockupwhite2.png           
 │  │  ├─ logo.png                       
 │  │  ├─ profile.jpg                    
 │  │  └─ tieneke.png                    
 │  ├─ js                                
 │  │  ├─ graphs.js                      
-│  │  ├─ index-min.js                   
 │  │  ├─ index.js                       
+│  │  ├─ sw.js                          
 │  │  └─ userList.js                    
 │  ├─ browserconfig.xml                 
 │  ├─ manifest.json                     
@@ -131,12 +131,13 @@ glory-days
 │  │  └─ nav.hbs                        
 │  ├─ chart.hbs                         
 │  ├─ dashboard.hbs                     
-│  ├─ home.hbs                          
 │  ├─ location.hbs                      
 │  ├─ memories.hbs                      
 │  ├─ not-found.hbs                     
 │  ├─ noteList.hbs                      
 │  ├─ offline.hbs                       
+│  ├─ settings.hbs                      
+│  ├─ styleguide.hbs                    
 │  └─ userList.hbs                      
 ├─ app.js                               
 ├─ database-example.json                
@@ -144,8 +145,7 @@ glory-days
 ├─ LICENSE                              
 ├─ package-lock.json                    
 ├─ package.json                         
-└─ readme.md                            
-
+└─ readme.md     
 ```
 > *app.js*  
 
