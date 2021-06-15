@@ -27,6 +27,8 @@ GoodGoodNotBad heeft nu een volledig iPhone design van hun GloryDays app die ger
 
 ***
 
+# Persona
+
 # De oplossing
 Voor de app hebben wij ervoor gekozen om de index pagina echt een dashboard te maken. Hierbij zie je als eerst de belangrijkste data van een tehuis in een oogopslag. Dit zie je zowel in een grafiek als in een blok element. Boven bevindt zich een nav waarbij je kan doorlinken naar de patientlijst. Op de patienlijst zie je de patienten staan en sorteer opties. Druk je op een patient dan krijg je een element te zien met verschillende buttons, grafieken die specifiek slaan op de patient en wat positieve herinneringen van de patient. De buttons brengen je naar een notities pagina waarbij je notities kan inzien, een sessies pagina waarbij je de afgelopen sessies kan inzien en een herinneringen pagina waarbij je specifieke informatie kan vinden over een specifieke patient, de informatie die je hier ziet staan is volledig genomen uit de iPhone variant van de GloryDays app.
 
